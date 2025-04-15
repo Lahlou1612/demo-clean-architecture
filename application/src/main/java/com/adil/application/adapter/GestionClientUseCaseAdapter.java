@@ -11,6 +11,7 @@ import java.util.List;
 @Component
 public class GestionClientUseCaseAdapter {
     private final GestionClientUseCase gestionClientUseCase;
+    
     private final ClientDTOMapper clientDTOMapper;
 
     public GestionClientUseCaseAdapter(GestionClientUseCase gestionClientUseCase, ClientDTOMapper clientDTOMapper) {
